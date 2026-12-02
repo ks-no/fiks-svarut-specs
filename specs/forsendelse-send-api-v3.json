@@ -467,7 +467,7 @@
           "svarPaForsendelseId": {
             "$ref": "#/components/schemas/svarPaForsendelseId"
           },
-          "dpikonfigurasjon": {
+          "dpiKonfigurasjon": {
             "type": "object",
             "nullable": true,
             "properties": {
