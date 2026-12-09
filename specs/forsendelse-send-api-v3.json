@@ -742,6 +742,7 @@
         "description": "Metadata for forsendelsen og tilhørende vedlegg for en forsendelse som skal sendes til helsepersonell eller helseforetak i Norsk Helsenett.",
         "required": [
           "tittel",
+          "ikkeSensitivTittel",
           "mottakertype",
           "avsenderKontakt",
           "pasient"
@@ -752,7 +753,14 @@
             "minLength": 1,
             "maxLength": 200,
             "type": "string",
-            "description": "Tittel på forsendelsen"
+            "description": "Tittel på forsendelsen. Denne skal ikke inneholde sensitiv data."
+          },
+          "ikkeSensitivTittel": {
+            "minLength": 1,
+            "maxLength": 200,
+            "pattern": "[\\s\\S]*[^\\s\\u001c-\\u001f\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000\\ufeff][\\s\\S]*",
+            "type": "string",
+            "description": "Ikke-sensitiv tittel for visning i SvarUt GUI. Dette blir ikke videresendt til NHN. Avsender er ansvarlig for at tittelen ikke inneholder sensitiv informasjon."
           },
           "beskrivelse": {
             "minLength": 1,
