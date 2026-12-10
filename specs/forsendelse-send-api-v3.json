@@ -758,7 +758,6 @@
           "ikkeSensitivTittel": {
             "minLength": 1,
             "maxLength": 200,
-            "pattern": "[\\s\\S]*[^\\s\\u001c-\\u001f\\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000\\ufeff][\\s\\S]*",
             "type": "string",
             "description": "Ikke-sensitiv tittel for visning i SvarUt GUI. Dette blir ikke videresendt til NHN. Avsender er ansvarlig for at tittelen ikke inneholder sensitiv informasjon."
           },
